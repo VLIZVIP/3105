@@ -5,10 +5,51 @@
   "sourceLinkTitle": "Repositorio",
   "sourceLinkUrl": "https://github.com/VLIZVIP/3105/tree/gbox-source",
   "sourceImage": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/vliz-gold.png?v=20261117152859",
-  "sourceUpdateTime": "2026-11-20T16:41:09-0400",
-  "sourceDescription": "Descargas retiradas temporalmente para revisión.",
+  "sourceUpdateTime": "2026-11-27T15:12:39-04:00",
+  "sourceDescription": "Catálogo de aplicaciones VLIZ para iPhone.",
   "appCategories": [
     "Utilidades"
   ],
-  "appRepositories": []
+  "appRepositories": [
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-11-27T15:12:39-04:00",
+      "appName": "MANGO XIT",
+      "appVersion": "3.2.5",
+      "appImage": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/mango.png?v=20261117152859",
+      "appPackage": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/apps/MANGO-XIT-unsigned.ipa?v=3.2.5-b27-20261127",
+      "appDescription": "MANGO XIT para iPhone. Requiere firma antes de instalar."
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-11-27T15:12:39-04:00",
+      "appName": "INJECT IOS",
+      "appVersion": "3.2.5",
+      "appImage": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/inject.png?v=20261117152859",
+      "appPackage": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/apps/INJECT-IOS-unsigned.ipa?v=3.2.5-b27-20261127",
+      "appDescription": "INJECT IOS para iPhone. Requiere firma antes de instalar."
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appUpdateTime": "2026-11-27T15:12:39-04:00",
+      "appName": "VLIZ VIP",
+      "appVersion": "3.2.5",
+      "appImage": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/vliz-gold.png?v=20261117152859",
+      "appPackage": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/apps/VLIZ_VIP_IOS.ipa?v=3.2.5-b27-20261127",
+      "appDescription": "VLIZ VIP para iPhone. Requiere firma antes de instalar."
+    },
+    {
+      "appType": "SELF_SIGN",
+      "appCateIndex": 0,
+      "appName": "EXT",
+      "appVersion": "3.2.5",
+      "appUpdateTime": "2026-11-27T15:12:39-04:00",
+      "appImage": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/ext.png?v=20261117152859",
+      "appPackage": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/apps/EXT-unsigned.ipa?v=3.2.5-b27-20261127",
+      "appDescription": "EXT para iPhone. Requiere firma antes de instalar."
+    }
+  ]
 }
