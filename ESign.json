@@ -3,7 +3,7 @@
     "identifier":  "com.vlizvip.esign",
     "sourceURL":  "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/ESign.json",
     "iconURL":  "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/vliz-gold.png?v=20261117152859",
-    "description":  "CatÃ¡logo de aplicaciones VLIZ para iPhone.",
+    "description":  "Catálogo de aplicaciones VLIZ para iPhone.",
     "apps":  [
                  {
                      "name":  "VLIZ VIP",
@@ -11,7 +11,7 @@
                      "developerName":  "VLIZVIP",
                      "version":  "3.2.12",
                      "versionDate":  "2026-12-19T19:27:00-04:00",
-                     "versionDescription":  "VersiÃ³n personalizada 3.2.12 (build 40) con soporte iOS 18 y 27.3.",
+                     "versionDescription":  "Versión personalizada 3.2.12 (build 40) con soporte iOS 18 y 27.3.",
                      "downloadURL":  "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/apps/VLIZ_VIP_IOS.ipa",
                      "localizedDescription":  "VLIZ VIP para iPhone. Requiere firma antes de instalar.",
                      "iconURL":  "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/vliz-gold.png?v=20261117152859",
