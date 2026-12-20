@@ -1,52 +1,26 @@
 {
-  "name": "VLIZ Apps",
-  "identifier": "com.vlizvip.esign",
-  "sourceURL": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/ESign.json",
-  "iconURL": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/vliz-gold.png?v=20261117152859",
-  "description": "Catálogo de aplicaciones VLIZ para iPhone.",
-  "apps": [
-    {
-      "name": "MANGO XIT",
-      "bundleIdentifier": "com.imangoxit.app",
-      "developerName": "VLIZVIP",
-      "version": "3.2.12",
-      "versionDate": "2026-12-19T19:27:00-04:00",
-      "versionDescription": "Versión personalizada 3.2.12 (build 40) con soporte iOS 18 y 27.3.",
-      "downloadURL": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/apps/MANGO-XIT-unsigned.ipa",
-      "localizedDescription": "MANGO XIT para iPhone. Requiere firma antes de instalar.",
-      "iconURL": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/mango.png?v=20261117152859",
-      "size": 3372779,
-      "sha256": "e4ede84e13f6f3bab9333f04886fbe0b50a6488dc1e034be1711684707b7f4a2",
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "INJECT IOS",
-      "bundleIdentifier": "com.injectios.app",
-      "developerName": "VLIZVIP",
-      "version": "3.2.12",
-      "versionDate": "2026-12-19T19:27:00-04:00",
-      "versionDescription": "Versión personalizada 3.2.12 (build 40) con soporte iOS 18 y 27.3.",
-      "downloadURL": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/apps/INJECT-IOS-unsigned.ipa",
-      "localizedDescription": "INJECT IOS para iPhone. Requiere firma antes de instalar.",
-      "iconURL": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/inject.png?v=20261117152859",
-      "size": 4553936,
-      "sha256": "9c322894c23b0d357c7168744a39bcb27176b7929389758a5e69028135b11393",
-      "minOSVersion": "16.0"
-    },
-    {
-      "name": "VLIZ VIP",
-      "bundleIdentifier": "com.vlizvip.app",
-      "developerName": "VLIZVIP",
-      "version": "3.2.12",
-      "versionDate": "2026-12-19T19:27:00-04:00",
-      "versionDescription": "Versión personalizada 3.2.12 (build 40) con soporte iOS 18 y 27.3.",
-      "downloadURL": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/apps/VLIZ_VIP_IOS.ipa",
-      "localizedDescription": "VLIZ VIP para iPhone. Requiere firma antes de instalar.",
-      "iconURL": "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/vliz-gold.png?v=20261117152859",
-      "size": 6151133,
-      "sha256": "3e995a4c1a08801179fc3b071c3bbc5ca6fbfd0218f4e8faa71391c4d179cf3b",
-      "minOSVersion": "16.0"
-    }
-  ],
-  "news": []
+    "name":  "VLIZ Apps",
+    "identifier":  "com.vlizvip.esign",
+    "sourceURL":  "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/ESign.json",
+    "iconURL":  "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/vliz-gold.png?v=20261117152859",
+    "description":  "CatÃ¡logo de aplicaciones VLIZ para iPhone.",
+    "apps":  [
+                 {
+                     "name":  "VLIZ VIP",
+                     "bundleIdentifier":  "com.vlizvip.app",
+                     "developerName":  "VLIZVIP",
+                     "version":  "3.2.12",
+                     "versionDate":  "2026-12-19T19:27:00-04:00",
+                     "versionDescription":  "VersiÃ³n personalizada 3.2.12 (build 40) con soporte iOS 18 y 27.3.",
+                     "downloadURL":  "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/apps/VLIZ_VIP_IOS.ipa",
+                     "localizedDescription":  "VLIZ VIP para iPhone. Requiere firma antes de instalar.",
+                     "iconURL":  "https://raw.githubusercontent.com/VLIZVIP/3105/gbox-source/icons/vliz-gold.png?v=20261117152859",
+                     "size":  6151133,
+                     "sha256":  "3e995a4c1a08801179fc3b071c3bbc5ca6fbfd0218f4e8faa71391c4d179cf3b",
+                     "minOSVersion":  "16.0"
+                 }
+             ],
+    "news":  [
+
+             ]
 }
